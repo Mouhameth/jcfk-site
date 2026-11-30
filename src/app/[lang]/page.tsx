@@ -162,6 +162,29 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
           </div>
         </section>
 
+        <section id="programmes" className="section section--white section--joined">
+          <div className="container">
+            <div className="head center">
+              <p className="eyebrow">{t.annual.eyebrow}</p>
+              <h2 className="h2">{t.annual.title}</h2>
+              <p className="head__text">{t.annual.text}</p>
+            </div>
+            <div className="grid grid--3">
+              {t.annual.items.map((plan) => (
+                <div className="plan" key={plan.title}>
+                  <h3>{plan.title}</h3>
+                  <p className="plan__age">{plan.age}</p>
+                  <ul>
+                    {plan.points.map((point) => (
+                      <li key={point}>{point}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
         <section id="services" className="section">
           <div className="container">
             <div className="head head--narrow">
@@ -241,8 +264,13 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
                 </li>
               ))}
             </ol>
-            <div className="steps__cta">
-              <a href="#contact" className="btn btn--navy">
+            <div className="fee">
+              <div>
+                <p className="fee__label">{t.enrolment.fee.label}</p>
+                <p className="fee__value">{t.enrolment.fee.value}</p>
+                <p className="fee__note">{t.enrolment.fee.note}</p>
+              </div>
+              <a href="#contact" className="btn btn--gold">
                 {t.enrolment.cta}
               </a>
             </div>

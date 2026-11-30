@@ -2,7 +2,7 @@ export const fr = {
   meta: {
     title: 'J.C.F.K — Crèche et école maternelle bilingue aux Almadies, Dakar',
     description:
-      "Crèche, école maternelle et garderie aux Almadies (Dakar). Programme international bilingue français-anglais, garderie ouverte 12 mois sur 12, service à la carte.",
+      "Crèche, école maternelle et garderie aux Almadies (Dakar). Programme bilingue français-anglais, robotique et informatique, garderie ouverte 12 mois sur 12.",
   },
   skip: 'Aller au contenu',
   brandSub: 'Crèche · École maternelle',
@@ -44,9 +44,52 @@ export const fr = {
     title: 'Quatre piliers pour bien grandir',
     pillars: [
       { icon: 'person', title: 'Développement personnel', text: 'Confiance en soi, autonomie et vie en groupe, dès les premières années.' },
-      { icon: 'laptop', title: 'Technologie – Informatique', text: 'Une première initiation aux outils numériques, adaptée aux plus jeunes.' },
+      { icon: 'laptop', title: 'Technologie – Informatique', text: 'Robotique et premiers pas en informatique, adaptés aux plus jeunes.' },
       { icon: 'chat', title: 'Anglais', text: 'Un bain bilingue au quotidien pour apprendre l’anglais naturellement.' },
       { icon: 'search', title: 'Découverte', text: 'Observer, explorer, expérimenter : la curiosité au cœur des activités.' },
+    ],
+  },
+  annual: {
+    eyebrow: 'Nos programmes annuels',
+    title: 'Un programme pour chaque étape',
+    text: 'Trois programmes sur l’année scolaire, qui avancent avec l’enfant.',
+    items: [
+      {
+        title: 'Maternelle',
+        age: '3 à 5 ans',
+        points: [
+          'Ateliers de robotique',
+          'Compétences linguistiques en anglais',
+          'Ateliers d’arts et de créativité',
+          'Développement des compétences motrices',
+          'Ateliers ludiques et de découverte',
+          'Introduction à l’informatique',
+        ],
+      },
+      {
+        title: 'Pré-scolaire',
+        age: '5 à 6 ans',
+        points: [
+          'Projets de robotique',
+          'Immersion en anglais avancé',
+          'Arts du spectacle et arts visuels',
+          'Compétences motrices globales et fines',
+          'Ateliers ludiques et de découverte',
+          'Informatique avancée',
+        ],
+      },
+      {
+        title: 'Maternelle et Services',
+        age: '3 à 6 ans',
+        points: [
+          'Options d’anglais multilingues',
+          'Arts numériques et médias',
+          'Défis moteurs avancés',
+          'Projets amusants et collaboratifs',
+          'Laboratoires de découverte scientifique',
+          'Robotique et programmation informatique',
+        ],
+      },
     ],
   },
   services: {
@@ -92,6 +135,12 @@ export const fr = {
       { title: 'Constituez le dossier', text: 'Nous vous indiquons les pièces à fournir et finalisons l’inscription avec vous.' },
     ],
     cta: 'Nous contacter',
+    fee: {
+      label: 'Frais d’inscription',
+      // Espaces insécables : le montant ne se coupe pas en fin de ligne.
+      value: 'À partir de 50\u00a0000\u00a0FCFA',
+      note: 'Le montant dépend du programme choisi. Contactez-nous pour le détail.',
+    },
   },
   faq: {
     eyebrow: 'Questions fréquentes',
@@ -100,8 +149,8 @@ export const fr = {
       { q: 'La garderie est-elle ouverte pendant les vacances ?', a: 'Oui. La garderie est ouverte 12 mois sur 12, avec un service à la carte selon vos besoins.' },
       { q: 'Dans quelles langues les enfants apprennent-ils ?', a: 'Le programme est international et bilingue : français et anglais.' },
       { q: 'Où se trouve l’école ?', a: 'Aux Almadies, Villa N° 09B, rue Philip Morris, près de l’immeuble Gana Guèye, à Dakar.' },
-      { q: 'À partir de quel âge accueillez-vous les enfants ?', a: 'Contactez-nous par WhatsApp, téléphone ou via le formulaire : nous vous orientons selon l’âge de votre enfant.' },
-      { q: 'Quels sont les horaires et les tarifs ?', a: 'Ils dépendent de la formule choisie. Contactez-nous pour recevoir toutes les informations.' },
+      { q: 'À partir de quel âge accueillez-vous les enfants ?', a: 'Les programmes de maternelle et de pré-scolaire accueillent les enfants de 3 à 6 ans. Pour la crèche et la garderie, contactez-nous : nous vous orientons selon l’âge de votre enfant.' },
+      { q: 'Quels sont les horaires et les tarifs ?', a: 'Les frais d’inscription sont à partir de 50 000 FCFA. Les horaires et les autres tarifs dépendent du programme choisi : contactez-nous pour recevoir toutes les informations.' },
     ],
   },
   contact: {
@@ -123,7 +172,7 @@ export const fr = {
     email: 'E-mail',
     phone: 'Téléphone',
     service: 'Votre demande concerne',
-    services: ['Crèche', 'École maternelle', 'Garderie', 'Service à la carte', 'Autre'],
+    services: ['Crèche', 'École maternelle', 'Pré-scolaire', 'Garderie', 'Service à la carte', 'Autre'],
     message: 'Message',
     submit: 'Envoyer le message',
     sending: 'Envoi en cours…',

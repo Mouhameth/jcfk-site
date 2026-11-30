@@ -276,6 +276,12 @@ figure {
   background: var(--navy);
   color: var(--white);
 }
+/* Suite directe de la section blanche précédente : pas de filet ni de marge entre les deux. */
+.section--joined {
+  margin-top: -1px;
+  border-top: 0;
+  padding-top: 0;
+}
 
 /* ---------- Accueil ---------- */
 .hero {
@@ -452,6 +458,9 @@ figure {
 .head--narrow .h2 {
   max-width: 640px;
 }
+.head__text {
+  margin-top: 14px;
+}
 
 .pillar {
   background: var(--ivory);
@@ -515,6 +524,57 @@ figure {
 }
 .service--featured h3 {
   color: var(--gold-soft);
+}
+
+/* ---------- Programmes annuels ---------- */
+.plan {
+  background: var(--ivory);
+  border-radius: 18px;
+  border-top: 4px solid var(--gold-line);
+  padding: 30px 28px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+.plan h3 {
+  font-family: var(--serif);
+  font-weight: 800;
+  font-size: 26px;
+  line-height: 1.2;
+}
+.plan__age {
+  border: 1.5px solid var(--gold);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-weight: 800;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--gold-ink);
+}
+.plan ul {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 15.5px;
+}
+.plan li {
+  position: relative;
+  padding-left: 22px;
+}
+.plan li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 0.55em;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--gold-line);
 }
 
 .day__intro {
@@ -603,10 +663,37 @@ figure {
   font-weight: 800;
   font-size: 24px;
 }
-.steps__cta {
-  display: flex;
-  justify-content: center;
+.fee {
   margin-top: 40px;
+  background: var(--navy);
+  color: var(--white);
+  border-radius: 22px;
+  padding: 32px 36px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.fee__label {
+  font-weight: 800;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold-soft);
+}
+.fee__value {
+  font-family: var(--serif);
+  font-weight: 800;
+  font-size: 34px;
+  line-height: 1.2;
+  margin: 4px 0 6px;
+  /* Chiffres alignés : les zéros « à l'ancienne » de la police ressemblent à des « o ». */
+  font-variant-numeric: lining-nums;
+}
+.fee__note {
+  font-size: 15px;
+  color: #e6eaf4;
 }
 
 /* ---------- FAQ ---------- */
@@ -982,7 +1069,9 @@ figure {
     .card,
     .pillar,
     .service,
+    .plan,
     .step,
+    .fee,
     .gallery figure,
     .faq details,
     .contact__info,
@@ -1057,6 +1146,7 @@ figure {
   .card,
   .pillar,
   .service,
+  .plan,
   .moment,
   .step,
   .gallery figure {
@@ -1067,6 +1157,7 @@ figure {
   .card:hover,
   .pillar:hover,
   .service:hover,
+  .plan:hover,
   .moment:hover,
   .step:hover,
   .gallery figure:hover {
@@ -1376,6 +1467,12 @@ figure {
   }
   .formcard {
     padding: 26px 20px;
+  }
+  .fee {
+    padding: 26px 22px;
+  }
+  .fee__value {
+    font-size: 24px;
   }
   .values {
     grid-template-columns: 1fr;

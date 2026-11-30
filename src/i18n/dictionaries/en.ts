@@ -4,7 +4,7 @@ export const en: Dictionary = {
   meta: {
     title: 'J.C.F.K — Bilingual nursery and preschool in Almadies, Dakar',
     description:
-      'Nursery, preschool and daycare in Almadies (Dakar). Bilingual French-English international curriculum, daycare open 12 months a year, à la carte service.',
+      'Nursery, preschool and daycare in Almadies (Dakar). Bilingual French-English curriculum, robotics and computing, daycare open 12 months a year.',
   },
   skip: 'Skip to content',
   brandSub: 'Nursery · Preschool',
@@ -46,9 +46,52 @@ export const en: Dictionary = {
     title: 'Four pillars for growing up well',
     pillars: [
       { icon: 'person', title: 'Personal development', text: 'Self-confidence, independence and life in a group, from the earliest years.' },
-      { icon: 'laptop', title: 'Technology – Computing', text: 'A first introduction to digital tools, adapted to young children.' },
+      { icon: 'laptop', title: 'Technology – Computing', text: 'Robotics and first steps in computing, adapted to young children.' },
       { icon: 'chat', title: 'English', text: 'Daily bilingual immersion to learn English naturally.' },
       { icon: 'search', title: 'Discovery', text: 'Observe, explore, experiment: curiosity at the heart of every activity.' },
+    ],
+  },
+  annual: {
+    eyebrow: 'Our annual programmes',
+    title: 'A programme for every stage',
+    text: 'Three programmes across the school year that grow with your child.',
+    items: [
+      {
+        title: 'Preschool',
+        age: 'Ages 3 to 5',
+        points: [
+          'Robotics workshops',
+          'English language skills',
+          'Arts and creativity workshops',
+          'Motor skills development',
+          'Play and discovery workshops',
+          'Introduction to computing',
+        ],
+      },
+      {
+        title: 'Pre-primary',
+        age: 'Ages 5 to 6',
+        points: [
+          'Robotics projects',
+          'Advanced English immersion',
+          'Performing and visual arts',
+          'Gross and fine motor skills',
+          'Play and discovery workshops',
+          'Advanced computing',
+        ],
+      },
+      {
+        title: 'Preschool and Services',
+        age: 'Ages 3 to 6',
+        points: [
+          'Multilingual English options',
+          'Digital arts and media',
+          'Advanced motor challenges',
+          'Fun, collaborative projects',
+          'Science discovery labs',
+          'Robotics and computer programming',
+        ],
+      },
     ],
   },
   services: {
@@ -94,6 +137,11 @@ export const en: Dictionary = {
       { title: 'Complete the file', text: 'We tell you which documents to provide and finalise the enrolment with you.' },
     ],
     cta: 'Contact us',
+    fee: {
+      label: 'Registration fee',
+      value: 'From 50,000\u00a0FCFA',
+      note: 'The amount depends on the programme you choose. Contact us for details.',
+    },
   },
   faq: {
     eyebrow: 'Frequently asked questions',
@@ -102,8 +150,8 @@ export const en: Dictionary = {
       { q: 'Is daycare open during the holidays?', a: 'Yes. Daycare is open 12 months a year, with an à la carte service to suit your needs.' },
       { q: 'Which languages do children learn in?', a: 'The curriculum is international and bilingual: French and English.' },
       { q: 'Where is the school?', a: 'In Almadies, Villa N° 09B, rue Philip Morris, near the Gana Guèye building, Dakar.' },
-      { q: 'From what age do you welcome children?', a: 'Contact us by WhatsApp, phone or the form: we will guide you according to your child’s age.' },
-      { q: 'What are the hours and fees?', a: 'They depend on the option you choose. Contact us to receive full details.' },
+      { q: 'From what age do you welcome children?', a: 'Our preschool and pre-primary programmes welcome children aged 3 to 6. For the nursery and daycare, contact us: we will guide you according to your child’s age.' },
+      { q: 'What are the hours and fees?', a: 'The registration fee starts from 50,000 FCFA. Hours and other fees depend on the programme you choose: contact us to receive full details.' },
     ],
   },
   contact: {
@@ -125,7 +173,7 @@ export const en: Dictionary = {
     email: 'Email',
     phone: 'Phone',
     service: 'Your enquiry is about',
-    services: ['Nursery', 'Preschool', 'Daycare', 'À la carte service', 'Other'],
+    services: ['Nursery', 'Preschool', 'Pre-primary', 'Daycare', 'À la carte service', 'Other'],
     message: 'Message',
     submit: 'Send message',
     sending: 'Sending…',

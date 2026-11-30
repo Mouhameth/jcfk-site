@@ -35,6 +35,8 @@ mais n'envoie qu'à l'adresse du compte Resend.
 
 - `src/lib/site.ts` : horaires d'ouverture (`hours`) et numéro WhatsApp (`whatsapp`, supposé identique au téléphone).
 - `src/i18n/dictionaries/fr.ts` et `en.ts` : tous les textes du site. Le déroulé « Une journée à J.C.F.K » est un exemple à adapter.
+- Programmes annuels (`annual` dans les dictionnaires) : les tranches d'âge (3–5, 5–6, 3–6 ans) sont des valeurs usuelles,
+  à faire confirmer par l'école ; les frais d'inscription sont affichés « à partir de 50 000 FCFA ».
 - `src/assets/` : la galerie contient cinq images d'illustration (générées, pas des photos de l'école) ; les remplacer par de vraies photos de l'école
   (mêmes noms de fichiers, ou adapter `galleryImages` dans `src/app/[lang]/page.tsx`).
 - Logo : `src/assets/logo.png` est extrait d'une affiche. Le remplacer par le fichier original pour un rendu net,
