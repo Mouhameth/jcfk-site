@@ -347,6 +347,13 @@ figure {
   border-bottom: 0;
 }
 
+/* Tablette et téléphone : la photo garde ses proportions, elle s'affiche en entier. */
+@media (max-width: 959px) {
+  .hero__img {
+    height: auto;
+  }
+}
+
 /* Grand écran : au chargement, l'accueil remplit exactement l'espace sous l'en-tête.
    63px = hauteur de l'en-tête (logo 44px + marges 16px + filet 3px) ; 72px = marge haute de l'accueil. */
 @media (min-width: 960px) {
@@ -1342,16 +1349,27 @@ figure {
     padding: 56px 20px;
   }
   .hero {
-    padding: 56px 20px 0;
+    padding: 28px 20px 0;
+  }
+  .hero__inner {
+    gap: 28px;
   }
   .hero h1 {
     font-size: 44px;
   }
   .hero__copy {
-    padding-bottom: 40px;
+    gap: 14px;
+    padding-bottom: 0;
   }
-  .hero__img {
-    height: 420px;
+  .hero__cta {
+    gap: 10px;
+    margin-top: 6px;
+  }
+  /* La pastille tient sur une ligne. */
+  .badge {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    padding: 5px 12px;
   }
   .h2 {
     font-size: 32px;
