@@ -119,11 +119,9 @@ export const fr = {
     title: "La vie à l'école en images",
     items: [
       { key: 'eleves', alt: 'Deux élèves en uniforme J.C.F.K devant l’école', caption: '' },
-      { key: 'classe', alt: 'Salle de classe lumineuse : petites tables, tableau noir et coin lecture', caption: 'Salle de classe' },
-      { key: 'jeux', alt: 'Espace de jeux coloré : tapis, cubes en bois et dînette', caption: 'Espace de jeux' },
-      { key: 'creche', alt: 'Coin crèche calme : lits à barreaux, peluches et fauteuil à bascule', caption: 'Coin crèche' },
-      { key: 'informatique', alt: 'Atelier informatique : ordinateurs et tablettes sur des tables à hauteur d’enfant', caption: 'Atelier informatique' },
-      { key: 'cour', alt: 'Cour de l’école : aire de jeux ombragée, palmier et bougainvilliers', caption: 'Cour et extérieur' },
+      { key: 'ecole', alt: 'Façade blanche de l’école J.C.F.K, avec son portail en bois et ses plantes en pot', caption: 'Notre école' },
+      { key: 'petiteSection', alt: 'Classe de petite section : tableau noir « Bienvenue en petite section », petites tables et étagères de livres', caption: 'Petite section' },
+      { key: 'salle', alt: 'Salle d’activités : petites tables blanches, tapis coloré et étagère de jeux', caption: 'Salle d’activités' },
     ],
   },
   enrolment: {

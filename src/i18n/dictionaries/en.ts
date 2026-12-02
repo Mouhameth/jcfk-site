@@ -121,11 +121,9 @@ export const en: Dictionary = {
     title: 'School life in pictures',
     items: [
       { key: 'eleves', alt: 'Two pupils in J.C.F.K uniform in front of the school', caption: '' },
-      { key: 'classe', alt: 'Bright classroom with small tables, a blackboard and a reading corner', caption: 'Classroom' },
-      { key: 'jeux', alt: 'Colourful play area with floor mats, wooden blocks and a play kitchen', caption: 'Play area' },
-      { key: 'creche', alt: 'Calm nursery corner with cots, soft toys and a rocking chair', caption: 'Nursery corner' },
-      { key: 'informatique', alt: 'Computing workshop with laptops and tablets on child-height desks', caption: 'Computing workshop' },
-      { key: 'cour', alt: 'School courtyard with a shaded playground, a palm tree and bougainvillea', caption: 'Playground and outdoors' },
+      { key: 'ecole', alt: 'White façade of the J.C.F.K school, with its wooden gate and potted plants', caption: 'Our school' },
+      { key: 'petiteSection', alt: 'Petite section classroom with a welcome blackboard, small tables and bookshelves', caption: 'Petite section' },
+      { key: 'salle', alt: 'Activity room with small white tables, a colourful rug and a shelf of games', caption: 'Activity room' },
     ],
   },
   enrolment: {

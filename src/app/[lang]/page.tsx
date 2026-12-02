@@ -1,12 +1,10 @@
 import Image, { type StaticImageData } from 'next/image'
 import { notFound } from 'next/navigation'
-import classe from '@/assets/classe.jpg'
-import cour from '@/assets/cour.jpg'
-import creche from '@/assets/creche.jpg'
+import ecole from '@/assets/ecole.jpg'
 import eleves from '@/assets/eleves.jpg'
 import hero from '@/assets/hero.jpg'
-import informatique from '@/assets/informatique.jpg'
-import jeux from '@/assets/jeux.jpg'
+import petiteSection from '@/assets/petite-section.jpg'
+import salle from '@/assets/salle.jpg'
 import { ContactForm } from '@/components/ContactForm'
 import { Footer } from '@/components/Footer'
 import { Header } from '@/components/Header'
@@ -17,11 +15,9 @@ import { site } from '@/lib/site'
 
 const galleryImages: Record<string, StaticImageData> = {
   eleves,
-  classe,
-  jeux,
-  creche,
-  informatique,
-  cour,
+  ecole,
+  petiteSection,
+  salle,
 }
 
 /** Données structurées pour les moteurs de recherche (schema.org). */
@@ -238,7 +234,7 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
                     src={galleryImages[item.key]}
                     alt={item.alt}
                     className={item.key === 'eleves' ? 'gallery__photo' : undefined}
-                    sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 380px"
+                    sizes="(max-width: 560px) 100vw, (max-width: 1000px) 50vw, 290px"
                   />
                   {item.caption ? <figcaption>{item.caption}</figcaption> : null}
                 </figure>

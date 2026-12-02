@@ -610,8 +610,19 @@ figure {
 /* ---------- Galerie ---------- */
 .gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  /* Quatre photos : 4 colonnes, puis 2 × 2, puis une seule colonne. */
+  grid-template-columns: repeat(4, 1fr);
   gap: 16px;
+}
+@media (max-width: 1000px) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 560px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
 }
 .gallery figure {
   position: relative;
